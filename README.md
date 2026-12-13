@@ -87,7 +87,36 @@ Flutter apps that work without internet, queue locally, and sync without duplica
 <table width="100%"><tr>
 <td valign="top">
 
-**01 &ensp; Kaar-e-Kamal** &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16">
+**01 &ensp; Fixious** &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16"> &ensp; [Live site](https://fixious.qualixofficial.com) &ensp; [Case file](https://www.ahmadkaleem.tech/case/fixious)
+
+Fixious is a civic reporting platform for Islamabad and Rawalpindi. Residents report local problems and follow them until they are resolved. A team of three built it as a university project.
+
+I built organizations and memberships, the core of civic reports, notifications, search, AI classification, audit logging and private reports. I also deployed it on AWS and Vercel.
+
+<details>
+<summary>Engineering details</summary>
+
+**Status changes.** Each one runs in a single PostgreSQL transaction that locks the report, saves its history and writes an audit entry. A stale update gets a 409 and nothing is overwritten.
+
+**Privacy.** The API checks every permission. Public pages return only approved fields and never include the reporter.
+
+**Notifications.** They are saved with the change that caused them. A background worker sends them later and retries failed email.
+
+**Classification.** A naive Bayes model inside the API suggests a category, severity and urgency. An admin decides.
+
+**Stack.** NestJS, TypeORM and Supabase PostgreSQL on AWS EC2. React on Vercel.
+
+</details>
+
+</td>
+</tr></table>
+
+---
+
+<table width="100%"><tr>
+<td valign="top">
+
+**02 &ensp; Kaar-e-Kamal** &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16">
 
 Kaar-e-Kamal is a welfare platform that manages assistance cases from application through verification and approval.
 
@@ -120,7 +149,7 @@ The system gives applicants, field workers, operations staff, and administrators
 <table width="100%"><tr>
 <td valign="top">
 
-**02 &ensp; Qualix** &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16">
+**03 &ensp; Qualix** &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16">
 
 Qualix handles sales and support conversations while connecting them to business knowledge and application actions across messaging platforms.
 
@@ -147,7 +176,7 @@ The AI system retrieves relevant information and uses connected tools rather tha
 <table width="100%"><tr>
 <td valign="top">
 
-**03 &ensp; Demetronics** &ensp; <sub>Full Stack Development Intern, Aug–Sep 2026</sub> &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16">
+**04 &ensp; Demetronics** &ensp; <sub>Full Stack Development Intern, Aug–Sep 2026</sub> &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16">
 
 Demetronics connects an IoT water-management system with mobile and web interfaces. 
 
@@ -174,7 +203,7 @@ The new architecture requires all device control and scheduling to pass through 
 <table width="100%"><tr>
 <td width="65%" valign="top">
 
-**04 &ensp; PakLand** &ensp; <sub>Academic Project</sub> &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16">
+**05 &ensp; PakLand** &ensp; <sub>Academic Project</sub> &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16">
 
 PakLand is a real-estate marketplace designed to address fake listings and unverified landlords.
 
@@ -190,7 +219,7 @@ The system automatically expires older listings to force active re-verification.
 <table width="100%"><tr>
 <td width="65%" valign="top">
 
-**05 &ensp; QEC Auto-Filler** &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16">
+**06 &ensp; QEC Auto-Filler** &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16">
 
 A browser extension that automatically fills and submits mandatory university course evaluation forms.
 
@@ -206,7 +235,7 @@ The extension loops through all subjects autonomously using configurable default
 <table width="100%"><tr>
 <td width="65%" valign="top">
 
-**06 &ensp; GradePilot** &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16">
+**07 &ensp; GradePilot** &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16">
 
 GradePilot is a grade simulator that applies university retake rules accurately when the official portal fails to do so.
 
