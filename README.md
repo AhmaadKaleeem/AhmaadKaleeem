@@ -180,7 +180,25 @@ The AI system retrieves relevant information and uses connected tools rather tha
 <table width="100%"><tr>
 <td valign="top">
 
-**04 &ensp; Demetronics** &ensp; <sub>Full Stack Development Intern, Aug–Sep 2026</sub> &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16">
+**04 &ensp; Messy Bun** &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16"> &ensp; [Windows beta](https://github.com/AhmaadKaleeem/messy-bun-account-switcher)
+
+Messy Bun is a Windows desktop app for using multiple Claude Code and Codex accounts. You can switch accounts in the middle of a chat and carry on from where you were.
+
+I built the Rust core, the Tauri desktop app and the TypeScript interface.
+
+Each account keeps its own sign-in and shows its own usage limits. The app saves your folder before an agent edits it, so you can undo one file and keep the rest.
+
+The first repo got 421 clones from 106 unique cloners in its first eight days on GitHub (14 to 21 December 2026).
+
+</td>
+</tr></table>
+
+---
+
+<table width="100%"><tr>
+<td valign="top">
+
+**05 &ensp; Demetronics** &ensp; <sub>Full Stack Development Intern, Aug–Sep 2026</sub> &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16">
 
 Demetronics connects an IoT water-management system with mobile and web interfaces. 
 
@@ -207,7 +225,7 @@ The new architecture requires all device control and scheduling to pass through 
 <table width="100%"><tr>
 <td width="65%" valign="top">
 
-**05 &ensp; PakLand** &ensp; <sub>Academic Project</sub> &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16">
+**06 &ensp; PakLand** &ensp; <sub>Academic Project</sub> &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16">
 
 PakLand is a real-estate marketplace designed to address fake listings and unverified landlords.
 
@@ -223,7 +241,7 @@ The system automatically expires older listings to force active re-verification.
 <table width="100%"><tr>
 <td width="65%" valign="top">
 
-**06 &ensp; QEC Auto-Filler** &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16">
+**07 &ensp; QEC Auto-Filler** &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16">
 
 A browser extension that automatically fills and submits mandatory university course evaluation forms.
 
@@ -239,7 +257,7 @@ The extension loops through all subjects autonomously using configurable default
 <table width="100%"><tr>
 <td width="65%" valign="top">
 
-**07 &ensp; GradePilot** &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16">
+**08 &ensp; GradePilot** &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16">
 
 GradePilot is a grade simulator that applies university retake rules accurately when the official portal fails to do so.
 
