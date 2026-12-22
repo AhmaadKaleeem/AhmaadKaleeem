@@ -54,9 +54,9 @@ APIs, layered architecture, background daemons, idempotency, rate limiting, RBAC
 <td width="50%" valign="top">
 
 **AI applications**<br>
-Retrieval-augmented pipelines, tool calling, multi-provider LLM orchestration, agent authorization.
+Retrieval-augmented pipelines, tool calling, multi-provider LLM orchestration.
 
-`LangChain` `RAG` `OpenRouter` `OPA` `ONNX`
+`LangChain` `RAG` `OpenRouter`
 
 </td>
 </tr><tr>
@@ -65,7 +65,7 @@ Retrieval-augmented pipelines, tool calling, multi-provider LLM orchestration, a
 **Security engineering**<br>
 RBAC built three ways, JWT with real-time revocation, policy enforcement that defaults to deny.
 
-`JWT` `OPA/Rego` `RLS` `RE2` `Ed25519`
+`JWT` `RLS`
 
 </td>
 <td width="50%" valign="top">
@@ -149,7 +149,7 @@ The system gives applicants, field workers, operations staff, and administrators
 <table width="100%"><tr>
 <td valign="top">
 
-**03 &ensp; Qualix** &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16">
+**03 &ensp; Qualix** &ensp; <img src="assets/badge-shipped.svg" alt="SHIPPED" height="16"> &ensp; [Live site](https://www.qualixofficial.com)
 
 Qualix handles sales and support conversations while connecting them to business knowledge and application actions across messaging platforms.
 
@@ -161,6 +161,10 @@ The AI system retrieves relevant information and uses connected tools rather tha
 <summary>Engineering details</summary>
 
 **Retrieval.** The system pulls live business context so agents answer using current data rather than outdated training knowledge.
+
+**Semantic search.** The support chatbot ranks FAQ answers by keyword with BM25 and by meaning with OpenAI embeddings, then merges the two rankings with Reciprocal Rank Fusion. A question can find its answer even when the wording is different.
+
+**Semantic cache.** The first message of a conversation is compared with earlier ones. At 92% similarity or higher, Qualix reuses the saved reply from Redis and skips the model call.
 
 **Background processing.** Dedicated workers handle follow-up scheduling and periodic tasks.
 
@@ -253,37 +257,6 @@ The engine handles non-credit logic and live what-if scenarios entirely in the b
 **[mahlernim/google-timeline-visualizer](https://github.com/mahlernim/google-timeline-visualizer)** (~2.6k★)
 
 Contributed stability and performance improvements to the core application ([#132](https://github.com/mahlernim/google-timeline-visualizer/pull/132), [#195](https://github.com/mahlernim/google-timeline-visualizer/pull/195)). Fixed a persistent Android notification leak by properly routing lifecycle cleanup through the application services. Prototyped an incremental caching strategy that preserves historical route points during long trips without sacrificing render performance.
-
-<img src="assets/divider.svg" width="100%" alt="">
-
-### On the workbench
-
-<table width="100%"><tr>
-<td valign="top">
-
-**Actsurance** &ensp; <img src="assets/badge-building.svg" alt="BUILDING" height="16">
-
-Actsurance is an authorization gateway that sits between autonomous AI agents and target systems. AI agents acting on real systems currently have almost no access control compared to human-facing applications.
-
-I am building the gateway that intercepts agent requests, evaluates them against policies, and executes them securely.
-
-The system forces agents to request actions rather than holding credentials directly. A multi-step pipeline evaluates the request against rules and risk models, defaulting to deny if any service is unavailable. Python and Go power the core services.
-
-<details>
-<summary>Engineering details</summary>
-
-**Pipeline Flow.** Every request passes through authentication, rate limiting, a firewall, policy evaluation, and risk scoring before it can be executed by a sealed broker.
-
-**Fail-closed design.** If the policy engine, risk scorer, or database go offline, the system denies the request to prevent unauthorized actions.
-
-**Human escalation.** The system can explicitly route high-risk requests to a human for approval before execution.
-
-**Credential isolation.** Credentials for the target systems are injected locally at the execution step so the AI agent never sees them.
-
-</details>
-
-</td>
-</tr></table>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
