@@ -103,6 +103,7 @@ def social_chips():
         ("link-email.svg", "EMAIL"),
         ("link-linkedin.svg", "LINKEDIN"),
         ("link-portfolio.svg", "PORTFOLIO"),
+        ("link-resume.svg", "RESUME"),
         ("link-github.svg", "GITHUB"),
     ]
     for fname, label in items:
