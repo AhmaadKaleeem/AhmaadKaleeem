@@ -219,6 +219,8 @@ It is plain JavaScript on Manifest V3. One part reads the page, one does the mat
 
 **What does Ahmad Kaleem Bhatti do?** Ahmad is a backend engineer who also builds the screens, on the web, on phones and on Windows.
 
+**Does Ahmad do full stack work?** Yes. Both of his internships were full stack roles, and he builds websites in React and phone apps in Flutter along with the servers behind them.
+
 **Is Ahmad open to work?** Yes, for a software engineering role, remote or on-site, with relocation if needed. The [resume](https://www.ahmadkaleem.tech/Ahmad_Kaleem_Resume.pdf) is one page.
 
 **How can I reach Ahmad?** Write to [ahmadkaleeem1@gmail.com](mailto:ahmadkaleeem1@gmail.com) or send a message on [LinkedIn](https://linkedin.com/in/ahmadkaleembhatti).
