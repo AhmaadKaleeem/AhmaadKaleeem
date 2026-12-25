@@ -91,7 +91,7 @@ Flutter apps that save work on the phone when there is no internet and upload it
 
 **A website where residents of Islamabad and Rawalpindi report a broken streetlight and follow the repair.**
 
-I led the team of three that built it as a university project and put it live in 13 working days. I wrote most of the report pages, the map layer that groups nearby reports, search, notifications, the AI suggestions and private reports. I also deployed it on AWS and Vercel.
+I led the team of three that built it as a university project and put it live in 17 days. I wrote most of the report pages, the map layer that groups nearby reports, search, notifications, the AI suggestions and private reports. I also deployed it on AWS and Vercel.
 
 <details>
 <summary>Engineering details</summary>
